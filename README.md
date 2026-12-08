@@ -14,7 +14,7 @@
 |---|---|
 | [Releases](https://github.com/makhina-coltd/voron-24-build-notes-makhina/releases) | Voron 2.4R2 組立マニュアルの日本語改訂版（PDF） |
 | `manual/source/` | なし（PDFを直接編集しているため、PDFが編集用データを兼ねる） |
-| `bom/` | 部品表（準備中） |
+| `bom/` | 部品表（Excel）。Voron 公式のBOM、LDOキットのBOM、届いたキットの現物を照合した一覧 |
 | `CHANGELOG.md` | 改訂履歴 |
 
 ## 元にした資料
